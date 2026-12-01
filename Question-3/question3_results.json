@@ -1,0 +1,5 @@
+{
+    "Mean-Pooled Baseline": 91.42,
+    "Multi-Kernel CNN": 91.71,
+    "Character-Word Fusion CNN": 91.95
+}
